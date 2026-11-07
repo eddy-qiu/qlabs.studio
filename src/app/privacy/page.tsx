@@ -146,14 +146,12 @@ export default function Privacy() {
           <span className="text-[11px] text-muted">
             &copy; {new Date().getFullYear()} qlabs LLC
           </span>
-          <a
-            href="https://github.com/eddy-qiu"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/"
             className="text-[11px] text-muted hover:text-foreground transition-colors"
           >
-            github
-          </a>
+            home
+          </Link>
         </div>
       </footer>
     </>
