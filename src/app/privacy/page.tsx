@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "privacy policy — qlabs",
+  title: "privacy policy | qlabs",
   description: "qlabs privacy policy.",
 };
 
@@ -46,17 +46,17 @@ export default function Privacy() {
             </p>
             <ul>
               <li>
-                <strong>contact information</strong> — if you contact us via
+                <strong>contact information</strong>: if you contact us via
                 email, we collect your email address and any information you
                 provide.
               </li>
               <li>
-                <strong>usage data</strong> — our apps may collect anonymous
+                <strong>usage data</strong>: our apps may collect anonymous
                 usage analytics to improve functionality. this data does not
                 personally identify you.
               </li>
               <li>
-                <strong>device information</strong> — we may collect device
+                <strong>device information</strong>: we may collect device
                 type, OS version, and app version for troubleshooting and
                 compatibility.
               </li>

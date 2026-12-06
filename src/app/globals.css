@@ -3,18 +3,37 @@
 @theme inline {
   --color-background: #000000;
   --color-foreground: #ffffff;
-  --color-muted: #888888;
-  --color-border: #1a1a1a;
-  --color-surface: #0a0a0a;
+  --color-muted: #8a8a8a;
+  --color-border: #1c1c1c;
+  --color-surface: #0f0f0f;
+  --color-panel: #161616;
+  --color-paper: #efefef;
+  --color-ink: #151515;
+  --color-ink-muted: #6a6a6a;
+  --font-sans: var(--font-geist);
   --font-mono: var(--font-space-mono);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-sans), system-ui, sans-serif;
 }
 
 ::selection {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
