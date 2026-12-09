@@ -5,7 +5,6 @@ import { ContactForm, TeardownForm } from "@/components/forms";
 import { ServiceArt } from "@/components/service-art";
 import { Board, Browser, Phone } from "@/components/frames";
 import {
-  alsoBuilding,
   compare,
   faqs,
   plans,
@@ -180,20 +179,6 @@ export default function Home() {
                   </div>
                 </article>
               ))}
-            </div>
-
-            <div className="mt-16 border-t border-border pt-8 sm:mt-28">
-              <p className="text-sm text-muted">Also in the works</p>
-              <div className="mt-6 grid gap-8 md:grid-cols-3">
-                {alsoBuilding.map((a) => (
-                  <div key={a.name}>
-                    <p className="font-medium">
-                      {a.name} <span className="ml-1 text-sm font-normal text-muted">{a.kind}</span>
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-muted">{a.body}</p>
-                  </div>
-                ))}
-              </div>
             </div>
           </Container>
         </section>

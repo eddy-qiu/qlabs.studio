@@ -171,12 +171,6 @@ export const projects: Project[] = [
   },
 ];
 
-export const alsoBuilding = [
-  { name: "Growbid", kind: "SaaS", body: "Runs Apple Search Ads for subscription apps and keeps ROAS above a floor." },
-  { name: "0water", kind: "iOS app", body: "A private AI chat app. The model runs on the phone, nothing leaves it." },
-  { name: "wonderlove", kind: "Web app", body: "An AI travel planner with live flight search." },
-];
-
 export const steps = [
   { title: "Call", body: "Twenty minutes on what you want to build and why." },
   { title: "Quote", body: "Within two days: scope, timeline and one fixed price." },
