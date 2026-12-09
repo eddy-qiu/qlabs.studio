@@ -44,13 +44,13 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
           <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-muted">{p.intro}</p>
         </header>
 
-        <div className="mx-auto mt-14 max-w-6xl px-5 sm:px-8">
+        <div className="mx-auto mt-10 max-w-6xl px-5 sm:mt-14 sm:px-8">
           <div className="overflow-hidden rounded-2xl">
             <Board p={p} priority />
           </div>
         </div>
 
-        <section className="mx-auto mt-16 grid max-w-6xl gap-x-8 gap-y-6 border-b border-border px-5 pb-12 text-sm sm:grid-cols-4 sm:px-8">
+        <section className="mx-auto mt-10 grid max-w-6xl grid-cols-2 gap-x-8 gap-y-6 border-b border-border px-5 pb-10 text-sm sm:mt-16 sm:grid-cols-4 sm:pb-12 sm:px-8">
           {[
             ["Type", p.kind],
             ["Year", p.year],
@@ -64,7 +64,7 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
           ))}
         </section>
 
-        <article className="mx-auto max-w-2xl px-5 py-20 sm:px-8">
+        <article className="mx-auto max-w-2xl px-5 py-14 sm:px-8 sm:py-20">
           <h2 className="text-2xl font-medium tracking-tight">Overview</h2>
           <div className="mt-5 space-y-5 text-lg leading-relaxed text-muted">
             {p.paragraphs.map((t) => (
@@ -72,7 +72,7 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
             ))}
           </div>
 
-          <h2 className="mt-16 text-2xl font-medium tracking-tight">What we built</h2>
+          <h2 className="mt-12 text-2xl font-medium tracking-tight sm:mt-16">What we built</h2>
           <dl className="mt-6 divide-y divide-border border-y border-border">
             {p.built.map((b) => (
               <div key={b.title} className="grid gap-1 py-5 sm:grid-cols-[10rem_1fr] sm:gap-6">
@@ -84,7 +84,7 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
 
           {p.stats.length > 0 && (
             <>
-              <h2 className="mt-16 text-2xl font-medium tracking-tight">By the numbers</h2>
+              <h2 className="mt-12 text-2xl font-medium tracking-tight sm:mt-16">By the numbers</h2>
               <dl className="mt-6 grid grid-cols-3 gap-6">
                 {p.stats.map(([k, v]) => (
                   <div key={v}>
@@ -129,7 +129,7 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
         </section>
 
         <section className="bg-paper text-ink">
-          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 py-20 sm:px-8 md:flex-row md:items-center">
+          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 py-14 sm:px-8 sm:py-20 md:flex-row md:items-center">
             <div>
               <h2 className="text-4xl font-medium tracking-[-0.03em] sm:text-5xl">Have something similar in mind?</h2>
               <p className="mt-3 text-lg text-ink-muted">Start with a one-week trial. Fixed price, no lock-in.</p>

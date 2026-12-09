@@ -4,8 +4,8 @@ import { projects, site } from "@/lib/site";
 export function Footer() {
   return (
     <footer className="border-t border-border">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-8 md:grid-cols-12">
-        <div className="md:col-span-6">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-10 px-5 py-12 sm:px-8 sm:py-16 md:grid-cols-12">
+        <div className="col-span-2 md:col-span-6">
           <p className="font-mono text-lg font-bold">
             q<span className="text-muted">labs</span>
           </p>
